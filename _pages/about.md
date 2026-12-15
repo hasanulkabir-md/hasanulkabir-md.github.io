@@ -7,17 +7,18 @@ redirect_from:
   - /about.html
 ---
 
-I recently completed my M.Sc. in **Computer Science and Technology** at **Nanjing Normal University (NJNU)**, where I conducted research under the supervision of **Professor Xiaojun Qian**. I earned my B.Sc. in Computer Science and Technology from **Henan Polytechnic University** in 2021.
+I am currently pursuing my **Ph.D. at Chongqing University** under the supervision of **Professor Wu Quanwang (吴全旺)**. I recently completed my **M.Sc. in Computer Science and Technology** at **Nanjing Normal University (NJNU)**, where I conducted research under the supervision of **Professor Xiaojun Qian**. I earned my **B.Sc. in Computer Science and Technology** from **Henan Polytechnic University** in 2021.
 
-My research interests span Artificial Intelligence, Machine Learning, Deep Learning, Autonomous Systems, and Software Testing. My recent work focuses on vision-based social navigation, dynamic obstacle avoidance using deep reinforcement learning, and trajectory prediction for autonomous robots.
+My research interests span Artificial Intelligence, Machine Learning, LLM, Deep Learning, Autonomous Systems, and Software Testing. My previous research focused on vision-based social navigation, dynamic obstacle avoidance using deep reinforcement learning, and trajectory prediction for autonomous robots.
 
-Beyond robotics, I am also interested in applying AI and computer vision to interdisciplinary domains such as **plant disease detection**, **precision agriculture**, and **medical image analysis**. I have received a **PhD admission offer from Chongqing University** and plan to begin my doctoral studies soon. Detailed descriptions of my projects and publications are available on the **[Projects](/projects/)** and **[Publications](/publications/)** pages. Under the supervision of **Professor Xiaojun Qian**, my work spans the following areas:
+Detailed descriptions of my projects and publications are available on the **[Projects](/projects/)** and **[Publications](/publications/)** pages.
 
 ### Research Interests
 
 - Artificial Intelligence
 - Machine Learning & Deep Learning
 - Computer Vision
+- LLM
 - Deep Reinforcement Learning
 - Autonomous Robots & Autonomous Vehicles
 - Multi-Agent Reinforcement Learning
@@ -27,10 +28,6 @@ Beyond robotics, I am also interested in applying AI and computer vision to inte
 - Plant Disease Detection
 - Precision Agriculture
 - Medical Image Analysis
-
-Previously, I completed my **B.Sc. in Computer Science and Technology** at **Henan Polytechnic University** in July 2021.
-
-> 🎓 **Received a PhD admission offer from Chongqing University. I will begin my doctoral studies soon.**
 
 
 ## News & Activities
